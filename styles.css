@@ -63,8 +63,8 @@ svg { display: block; }
 .icon-btn { width: 44px; height: 44px; display: grid; place-items: center; }
 .menu-toggle, .mobile-nav { display: none; }
 .hero {
-  --art-ratio: 16 / 13;
-  --art-width: min(100%, clamp(620px, 101svh, 1440px));
+  --art-ratio: 24 / 25;
+  --art-width: min(100%, clamp(500px, 79svh, 1240px));
   position: relative;
   isolation: isolate;
   overflow: clip;
