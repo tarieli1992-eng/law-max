@@ -63,8 +63,8 @@ svg { display: block; }
 .icon-btn { width: 44px; height: 44px; display: grid; place-items: center; }
 .menu-toggle, .mobile-nav { display: none; }
 .hero {
-  --art-ratio: 24 / 25;
-  --art-width: min(100%, clamp(500px, 79svh, 1240px));
+  --art-ratio: 791 / 635;
+  --art-width: min(100%, calc((100svh - var(--header-h)) * 1.08), 1500px);
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -84,10 +84,10 @@ svg { display: block; }
 }
 .hearing-wings {
   position: absolute;
-  inset: 0 auto 0 -23%;
-  width: 146%;
+  inset: 0 auto 0 -5%;
+  width: 110%;
   height: 100%;
-  mask-image: linear-gradient(to right, transparent, #000 15.75%, #000 84.25%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 4.55%, #000 95.45%, transparent);
 }
 .hero-photo, .hero-sculpture {
   position: absolute;
@@ -217,7 +217,7 @@ dialog::backdrop { background: #0c0a08cc; backdrop-filter: blur(4px); }
   .firm-grid { gap: 32px; }
 }
 @media (max-width: 730px) {
-  .hero { --art-width: 100%; }
+
   .hero-inner { padding-block: 24px 43px; }
   .hero-copy { margin-inline: 0; text-align: left; }
   .hero-copy .eyebrow, .hero-actions { justify-content: flex-start; }
