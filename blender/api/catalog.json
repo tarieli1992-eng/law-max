@@ -1,0 +1,212 @@
+{
+  "ka": {
+    "services": [
+      {
+        "id": "business",
+        "title": "კორპორაციული სამართალი",
+        "summary": "კომპანიის დაფუძნება, მართვა და პარტნიორთა ურთიერთობები.",
+        "detail": "ვარკვევთ, როგორ სურთ პარტნიორებს პასუხისმგებლობის განაწილება და ვინ რომელ გადაწყვეტილებას მიიღებს კომპანიაში.",
+        "items": [
+          "წესდების მომზადება",
+          "პარტნიორთა შეთანხმებები",
+          "კომპანიის მართვის წესები"
+        ]
+      },
+      {
+        "id": "contracts",
+        "title": "ხელშეკრულებები",
+        "summary": "პირობების შეთანხმება, ხელშეკრულების შედგენა და გადამოწმება.",
+        "detail": "ხელშეკრულების ტექსტს თქვენს შეთანხმებას ვადარებთ. ცალკე განვიხილავთ ფასს, შესრულების ვადებსა და პირობების შეცვლის წესს.",
+        "items": [
+          "პროექტის მომზადება",
+          "პირობების განხილვა",
+          "ცვლილებების შეთანხმება"
+        ]
+      },
+      {
+        "id": "disputes",
+        "title": "დავების გადაწყვეტა",
+        "summary": "საქმის შეფასება, მოლაპარაკება და სასამართლო წარმომადგენლობა.",
+        "detail": "ვადგენთ მოვლენების თანმიმდევრობას, ვეცნობით მტკიცებულებებს და განვიხილავთ, რა გზით შეიძლება დავის მოგვარება.",
+        "items": [
+          "საქმის მასალების შეფასება",
+          "მოლაპარაკების მომზადება",
+          "სასამართლოში წარმომადგენლობა"
+        ]
+      },
+      {
+        "id": "property",
+        "title": "უძრავი ქონება",
+        "summary": "ქონების შეძენა, გაყიდვა, იჯარა და დოკუმენტების შემოწმება.",
+        "detail": "ერთად განვიხილავთ საკუთრების დოკუმენტებს, ხელშეკრულების პირობებსა და ქონების გადაცემასთან დაკავშირებულ საკითხებს.",
+        "items": [
+          "საკუთრების დოკუმენტების შემოწმება",
+          "ნასყიდობის პირობები",
+          "იჯარის ხელშეკრულებები"
+        ]
+      },
+      {
+        "id": "employment",
+        "title": "შრომითი სამართალი",
+        "summary": "შრომითი პირობები და დამსაქმებელსა და დასაქმებულს შორის ურთიერთობა.",
+        "detail": "განვიხილავთ სამუშაო პირობებს, მხარეთა მიმოწერასა და შეთანხმებებს როგორც შრომითი ურთიერთობის დაწყებისას, ისე მისი შეცვლისა და დასრულებისას.",
+        "items": [
+          "შრომითი ხელშეკრულებები",
+          "შინაგანაწესის განხილვა",
+          "შრომითი დავები"
+        ]
+      },
+      {
+        "id": "data",
+        "title": "პერსონალური მონაცემები",
+        "summary": "მონაცემების შეგროვების, გამოყენებისა და გაზიარების წესები.",
+        "detail": "ვარკვევთ, რა მონაცემებს აგროვებს ორგანიზაცია, რა მიზნით ინახავს მათ და ვის აქვს მათზე წვდომა.",
+        "items": [
+          "მონაცემთა დამუშავების აღწერა",
+          "კონფიდენციალურობის პოლიტიკა",
+          "მონაცემთა გაზიარების პირობები"
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "id": "agreement",
+        "title": "ხელშეკრულების განხილვამდე",
+        "summary": "რა მოამზადოთ, რომ ხელშეკრულების პროექტი თქვენს შეთანხმებას შეადაროთ.",
+        "items": [
+          "მოამზადეთ ხელშეკრულების ბოლო ვერსია ყველა დანართთან ერთად.",
+          "შეაგროვეთ შეთავაზება და მიმოწერა, სადაც მხარეები პირობებზე შეთანხმდნენ.",
+          "ჩამოწერეთ ფასი, ვადები და თითოეული მხარის მოვალეობები ისე, როგორც თქვენ გესმით.",
+          "მონიშნეთ პუნქტები, რომელთა დაზუსტება ან შეცვლაც გსურთ."
+        ]
+      },
+      {
+        "id": "dispute-file",
+        "title": "როგორ დავალაგოთ დავის მასალები",
+        "summary": "მოვლენების მოკლე ისტორია და დოკუმენტები ერთ საქაღალდეში.",
+        "items": [
+          "ჩამოწერეთ მნიშვნელოვანი მოვლენები თარიღების მიხედვით.",
+          "თითოეულ მოვლენას დაურთეთ შესაბამისი ხელშეკრულების, წერილის ან ქვითრის ასლი.",
+          "შეინახეთ მიმოწერის სრული ვერსია დანართებით და ცალკე მონიშნეთ მნიშვნელოვანი მონაკვეთები.",
+          "მიუთითეთ, რომელი დოკუმენტი გაკლიათ და ვის შეიძლება ჰქონდეს ის."
+        ]
+      },
+      {
+        "id": "meeting",
+        "title": "პირველი შეხვედრა იურისტთან",
+        "summary": "წინასწარ ჩამოაყალიბეთ თქვენი მიზანი და კითხვები.",
+        "items": [
+          "რამდენიმე წინადადებით აღწერეთ, რა მოხდა და რისი მიღწევა გსურთ.",
+          "მოამზადეთ საქმესთან დაკავშირებული ძირითადი დოკუმენტების ასლები.",
+          "ჩაინიშნეთ უკვე დანიშნული შეხვედრები ან დოკუმენტებში მითითებული თარიღები.",
+          "ჩამოწერეთ კითხვები და პირველ ადგილზე თქვენთვის ყველაზე მნიშვნელოვანი მოაქციეთ."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "services": [
+      {
+        "id": "business",
+        "title": "Corporate law",
+        "summary": "Company formation, governance and shareholder relationships.",
+        "detail": "We look at how shareholders want to divide responsibilities and who will make which decisions within the company.",
+        "items": [
+          "Articles of association",
+          "Shareholder agreements",
+          "Governance procedures"
+        ]
+      },
+      {
+        "id": "contracts",
+        "title": "Contracts",
+        "summary": "Negotiating terms, drafting agreements and reviewing contracts.",
+        "detail": "We compare the draft with the deal you agreed, paying particular attention to price, performance deadlines and how the parties can change the terms.",
+        "items": [
+          "Contract drafting",
+          "Review of terms",
+          "Contract amendments"
+        ]
+      },
+      {
+        "id": "disputes",
+        "title": "Dispute resolution",
+        "summary": "Case assessment, negotiation and representation in court.",
+        "detail": "We establish the sequence of events, review the evidence and consider the available ways to resolve the dispute.",
+        "items": [
+          "Case assessment",
+          "Preparing for negotiations",
+          "Court representation"
+        ]
+      },
+      {
+        "id": "property",
+        "title": "Real estate",
+        "summary": "Property purchases, sales, leases and document review.",
+        "detail": "We examine ownership documents, the terms of the agreement and the practical arrangements for handing over the property.",
+        "items": [
+          "Ownership document review",
+          "Purchase and sale terms",
+          "Lease agreements"
+        ]
+      },
+      {
+        "id": "employment",
+        "title": "Employment law",
+        "summary": "Working conditions and employer–employee relationships.",
+        "detail": "We review employment terms, correspondence and agreements when a working relationship begins, changes or ends.",
+        "items": [
+          "Employment contracts",
+          "Workplace policy review",
+          "Employment disputes"
+        ]
+      },
+      {
+        "id": "data",
+        "title": "Personal data",
+        "summary": "How organisations collect, use and share personal information.",
+        "detail": "We examine what information an organisation collects, why it keeps it and who has access to it.",
+        "items": [
+          "Mapping data processing",
+          "Privacy policies",
+          "Data sharing terms"
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "id": "agreement",
+        "title": "Before a contract review",
+        "summary": "Gather what you need to compare the draft with the deal you agreed.",
+        "items": [
+          "Bring the latest draft and all its attachments.",
+          "Collect the offer and any correspondence recording the terms the parties agreed.",
+          "Write down the price, deadlines and each party’s responsibilities as you understand them.",
+          "Mark the clauses you would like to clarify or change."
+        ]
+      },
+      {
+        "id": "dispute-file",
+        "title": "Organising a dispute file",
+        "summary": "Bring a short timeline and the documents behind it together in one folder.",
+        "items": [
+          "List the important events in date order.",
+          "Match each event with a copy of the relevant agreement, letter or receipt.",
+          "Keep complete conversations and their attachments, and flag important passages separately.",
+          "List missing documents and who might hold a copy."
+        ]
+      },
+      {
+        "id": "meeting",
+        "title": "Your first meeting with a lawyer",
+        "summary": "Set out what you want to achieve and the questions you want to ask.",
+        "items": [
+          "Describe what happened and what you want to achieve in a few sentences.",
+          "Bring copies of the main documents relating to the matter.",
+          "Note upcoming appointments and any dates mentioned in your documents.",
+          "Write down your questions and put the most important one first."
+        ]
+      }
+    ]
+  }
+}

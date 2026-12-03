@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ka" data-catalog-url="./api/catalog.json">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100f0f">
+  <meta name="description" content="Law Max — იურიდიული კომპანია. გაეცანით პრაქტიკის სფეროებს და მოემზადეთ იურისტთან პირველი შეხვედრისთვის.">
+  <link rel="icon" type="image/svg+xml" href="./brand.svg">
+  <link rel="preload" as="image" media="(prefers-reduced-motion: no-preference)" href="./assets/hearing-opening.webp?v=497442d66408" fetchpriority="high">
+  <link rel="preload" as="image" media="(prefers-reduced-motion: reduce)" href="./assets/hearing-settled.webp?v=960d4b8af422" fetchpriority="high">
+  <link rel="preload" href="./assets/fonts/noto-serif-georgian-georgian.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./styles.css?v=f2f077940ce2">
+  <script defer src="./site.js?v=ed96cd8d2d37"></script>
+  <script defer src="./hearing.js?v=93fd65c12908"></script>
+  <title>Law Max — Blender-ის წინასწარი ხედი</title>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="monogram" viewBox="0 0 54 46"><g fill="none" stroke="currentColor" stroke-linecap="square"><path d="M3 6h12m-7 0v32h19" stroke-width="3.2"/><path d="M17 34V6l13 20L43 6v32m-6 0h12" stroke-width="3.2"/></g></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="business" viewBox="0 0 40 40"><path d="m3 13 17-9 17 9v2H3zM6 32h28M3 36h34M8 18v11m4-11v11m6-11v11m4-11v11m6-11v11m4-11v11"/><path d="M17 11h6"/></symbol>
+    <symbol id="contracts" viewBox="0 0 40 40"><path d="M23 32v4H6V4h18l7 7v6M23 4v8h8M11 16h13M11 21h8M11 26h5m5 5 2-7 10-11a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3L27 29zM30 17l5 5M21 31l6-2"/></symbol>
+    <symbol id="disputes" viewBox="0 0 40 40"><path d="M20 8v24m-7 2h14m-17 3h20M5 12l15-4 15 4M8 12l-6 13h12zm24 0-6 13h12zM2 25q6 8 12 0m12 0q6 8 12 0"/><circle cx="20" cy="6" r="2.2"/></symbol>
+    <symbol id="property" viewBox="0 0 40 40"><path d="m3 19 17-14 17 14M8 18v17h24V18M16 35V24h8v11M28 10V6h5v8"/></symbol>
+    <symbol id="employment" viewBox="0 0 40 40"><rect x="3" y="12" width="34" height="23" rx="2"/><path d="M13 12V8q0-3 3-3h8q3 0 3 3v4M3 20q17 9 34 0m-19 2h4v5h-4z"/></symbol>
+    <symbol id="data" viewBox="0 0 40 40"><path d="M20 3c4 4 10 6 15 6v10c0 8-7 14-15 18-8-4-15-10-15-18V9c5 0 11-2 15-6Z"/><rect x="14" y="18" width="12" height="10" rx="1.5"/><path d="M16 18v-3a4 4 0 0 1 8 0v3m-4 4v2"/></symbol>
+  </svg>
+  <a class="skip" href="#hero-title" data-t="skip">მთავარ შინაარსზე გადასვლა</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Law Max"><svg aria-hidden="true"><use href="#monogram"/></svg><span lang="en">Law Max</span></a>
+      <nav class="desktop-nav" aria-label="მთავარი მენიუ" data-label="nav">
+        <a href="#top" aria-current="location" data-t="home">მთავარი</a>
+        <a href="#practice" data-t="practiceNav">პრაქტიკა</a>
+        <a href="#firm" data-t="firm">ჩვენ შესახებ</a>
+        <a href="#guides" data-t="guides">გზამკვლევი</a>
+      </nav>
+      <div class="header-tools">
+        <div class="langs" role="group" aria-label="ენა" data-label="language">
+          <svg class="icon globe" aria-hidden="true"><use href="#globe"/></svg>
+          <button type="button" lang="ka" data-lang="ka" aria-label="ქართული" aria-pressed="true">ქარ</button><span aria-hidden="true">/</span><button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-toggle icon-btn" aria-controls="mobile-nav" aria-expanded="false" aria-label="მენიუს გახსნა" data-label="openMenu"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="მთავარი მენიუ" data-label="nav" hidden>
+      <a href="#top" data-t="home">მთავარი</a><a href="#practice" data-t="practiceNav">პრაქტიკა</a><a href="#firm" data-t="firm">ჩვენ შესახებ</a><a href="#guides" data-t="guides">გზამკვლევი</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-stage" aria-hidden="true">
+        <div class="hero-art hearing">
+          <canvas class="hearing-wings" width="2" height="160"></canvas>
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hearing-settled.webp?v=960d4b8af422">
+            <img class="hero-photo" src="./assets/hearing-opening.webp?v=497442d66408" alt="" width="1920" height="2000" fetchpriority="high" decoding="async" draggable="false">
+          </picture>
+          <video class="hero-sculpture" data-intro-end="3" data-src="./assets/hearing.mp4?v=7bbd62337fe0" data-still="./assets/hearing-settled.webp?v=960d4b8af422" width="1920" height="2000" preload="none" autoplay muted playsinline disablepictureinpicture disableremoteplayback tabindex="-1"></video>
+        </div>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label" data-t="heroLabel">იურიდიული კომპანია</p>
+          <h1 id="hero-title" tabindex="-1"><span data-t="headline1">სამართალი</span><span class="hero-accent" data-t="headline2">თქვენს მხარეს.</span></h1>
+          <p class="hero-intro" data-t="intro">გეხმარებით ბიზნესისა და პირადი სამართლებრივი საკითხების გადაწყვეტაში — პირველი კითხვიდან საქმის დასრულებამდე.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#practice"><span data-t="explore">პრაქტიკის სფეროები</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text-action" href="#firm"><span data-t="firm">ჩვენ შესახებ</span><svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="practice" class="practice section-block" aria-labelledby="practice-title">
+      <div class="wrap">
+        <p class="eyebrow" data-t="expertise">ექსპერტიზა</p>
+        <div class="section-heading">
+          <h2 id="practice-title" data-t="practiceTitle">პრაქტიკის სფეროები</h2>
+          <button class="line-action" id="all-services" type="button" aria-expanded="false" aria-controls="service-grid" hidden><span data-t="allServices">ყველა სფერო</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+        <div class="catalog-error" hidden role="status"><p data-t="loadProblem">პრაქტიკის სფეროებისა და გზამკვლევების ჩატვირთვა ვერ მოხერხდა.</p><button class="line-action" type="button" data-t="retry">ხელახლა ცდა</button></div>
+        <noscript><p>ბიზნეს სამართალი · ხელშეკრულებები · დავების გადაწყვეტა · უძრავი ქონება · შრომითი სამართალი · მონაცემთა დაცვა</p></noscript>
+      </div>
+    </section>
+    <section id="firm" class="firm" aria-labelledby="firm-title">
+      <div class="wrap firm-grid">
+        <div class="firm-art"><img src="./assets/library.webp" width="1448" height="1086" alt="ღია ფანჯარა თბილისის ხედით და სამუშაო მაგიდაზე დაწყობილი წიგნები" data-alt="library" loading="lazy" decoding="async"></div>
+        <div class="firm-copy">
+          <p class="eyebrow" data-t="firm">ჩვენ შესახებ</p>
+          <h2 id="firm-title" data-t="firmTitle">ჯერ ვუსმენთ.</h2>
+          <p class="firm-lead" data-t="firmLead">რა გსურთ შეიცვალოს თქვენი საქმის დასრულებისას?</p>
+          <p class="firm-body" data-t="firmBody">საუბარს ამ კითხვით ვიწყებთ. ერთად ვარჩევთ დოკუმენტებს, ვადარებთ შესაძლო გზებს და ვთანხმდებით მომდევნო ნაბიჯზე. თქვენ იცით, რა გადაწყვეტილება გაქვთ მისაღები და რას ნიშნავს თითოეული არჩევანი.</p>
+          <a class="line-action" href="#guides"><span data-t="prepare">მოემზადეთ შეხვედრისთვის</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="guides" class="guides section-block" aria-labelledby="guides-title">
+      <div class="wrap">
+        <p class="eyebrow" data-t="guideLabel">პირველ შეხვედრამდე</p>
+        <div class="section-heading"><h2 id="guides-title" data-t="guideTitle">პრაქტიკული გზამკვლევი</h2></div>
+        <div class="guide-list" id="guide-list"></div>
+        <div class="catalog-error" hidden role="status"><p data-t="loadProblem">პრაქტიკის სფეროებისა და გზამკვლევების ჩატვირთვა ვერ მოხერხდა.</p><button class="line-action" type="button" data-t="retry">ხელახლა ცდა</button></div>
+        <noscript><p>შეხვედრისთვის მოაგროვეთ შესაბამისი დოკუმენტები, თარიღები და კითხვები.</p></noscript>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <a class="brand" href="#top" aria-label="Law Max"><svg aria-hidden="true"><use href="#monogram"/></svg><span lang="en">Law Max</span></a>
+      <small>© 2026 Law Max</small>
+      <a href="#top" class="to-top"><span data-t="top">გვერდის თავში</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="detail" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button type="button" class="dialog-close icon-btn" aria-label="დახურვა" data-label="close" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      <p class="eyebrow" id="dialog-label"></p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-description" id="dialog-description"></p>
+      <div id="dialog-body"></div>
+    </div>
+  </dialog>
+</body>
+</html>
